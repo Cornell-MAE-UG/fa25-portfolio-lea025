@@ -55,6 +55,7 @@ footer {
 
 .container {
   max-width: 1100px;
+  width: 100%;
 }
 
 .project-item img {
@@ -134,30 +135,35 @@ footer {
 .gallery-container {
   display: flex;
   justify-content: center;
+  width: 100%;
   margin: auto;
 }
 
 .project-gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
   padding: 20px;
   margin: 0 auto;
+  width: 100%;
   max-width: 100%;
+  align-items: start;
 }
 
 .gallery-item {
-  overflow: hidden;
   text-align: center;
   transition: transform 0.3s ease;
-  max-width: 250px; 
-  max-height: 300px; 
+  width: 100%;
+  min-width: 0;
+  height: auto;
+  max-height: none;
+  overflow: visible;
 }
 
 .gallery-item img {
   width: 100%;
-  height: auto;
   aspect-ratio: 1 / 1;
+  height: auto;
   display: block;
   object-fit: cover;
   object-position: center;
@@ -169,18 +175,32 @@ footer {
 .gallery-item p {
   margin: 13px 0;
   font-size: .9rem;
+  line-height: 1.5;
   color: $text-color;
   white-space: normal;
   overflow: visible;
-  line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
 .gallery-item a {
+  display: block;
   text-decoration: none;
 }
 
 .gallery-item:hover {
-  transform: scale(1.05); 
+  transform: scale(1.02); 
+}
+
+@media (max-width: 768px) {
+  .project-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .project-gallery {
+    grid-template-columns: 1fr;
+  }
 }
 
 .project-image {
