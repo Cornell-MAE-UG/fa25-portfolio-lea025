@@ -6,6 +6,6 @@ technologies: Engineering Ethics, Risk Assessment, Ethical Decision-Making
 image: /assets/images/4300essay.jpg
 ---
 
-MAE 4300 Final Essay: Ethical Analysis of the Boeing 737 MAX Crisis. See full paper below:
+MAE 4300 Final Essay: Lea Staller's Ethical Analysis of the Boeing 737 MAX Crisis. See full paper below:
 
 <iframe src="{{ site.baseurl }}/assets/4300Essay.pdf" width="100%" height="800px"></iframe>
