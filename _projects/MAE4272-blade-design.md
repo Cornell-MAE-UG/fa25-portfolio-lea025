@@ -24,7 +24,7 @@ image: /assets/images/4272BladeInTunnel.png
     <section class="project-section">
         <h2>Project Overview</h2>
         <p>
-            As part of a team of four, I worked on the design, fabrication, and testing of a three-bladed wind turbine rotor. The objective was to maximize power output at the most probable wind speed
+            As part of a team of four, we worked on the design, fabrication, and testing of a three-bladed wind turbine rotor. The objective was to maximize power output at the most probable wind speed
             of 4.78 m/s while satisfying constraints on rotor speed, shaft torque, blade dimensions, and material strength. Our team designed a rotor featuring three 6-inch NACA 4412 blades attached to a standard hub.
         </p>
     </section>
