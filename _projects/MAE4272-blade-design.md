@@ -65,7 +65,7 @@ image: /assets/images/4272BladeInTunnel.png
         </figure>
 
         <figure class="project-figure">
-            <img src="{{ '/assets/images/4272BladeFracture.png' | relative_url }}>
+            <img src="{{ '/assets/images/4272BladeFracture.png' | relative_url }}">
             <figcaption>
                 Fractured blades following the failed test at 6 m/s.
             </figcaption>
