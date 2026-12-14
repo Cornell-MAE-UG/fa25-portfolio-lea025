@@ -38,7 +38,7 @@ image: /assets/images/4272BladeInTunnel.png
         </p>
 
         <figure class="project-figure">
-            <img src="/assets/images/4272BladeCAD.png">
+            <img src="{{ '/assets/images/4272BladeCAD.png' | relative_url }}">
             <figcaption>
                 CAD model showing our blade design.
             </figcaption>
@@ -58,14 +58,14 @@ image: /assets/images/4272BladeInTunnel.png
         </p>
 
         <figure class="project-figure">
-            <img src="/assets/images/4272BladePerformance.png">
+            <img src="{{ '/assets/images/4272BladePerformance.png' | relative_url }}">
             <figcaption>
                 Experimental performance results showing shaft power versus rotational speed and power coefficient versus tip-speed ratio.
             </figcaption>
         </figure>
 
         <figure class="project-figure">
-            <img src="/assets/images/4272BladeFracture.png">
+            <img src="{{ '/assets/images/4272BladeFracture.png' | relative_url }}>
             <figcaption>
                 Fractured blades following the failed test at 6 m/s.
             </figcaption>
