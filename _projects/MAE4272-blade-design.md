@@ -6,19 +6,11 @@ technologies: Fusion 360, MATLAB, Wind Tunnel Testing, Data Analysis
 image: /assets/images/4272BladeInTunnel.png
 ---
 
+MAE 4272: Fluids and Heat Transfer Laboratory | Fall 2026
+
+A team engineering project focused on the aerodynamic design, fabrication, and experimental testing of a small-scale wind turbine rotor.
 
 <main class="project-page">
-
-    <!-- Project Title -->
-    <section class="project-intro">
-        <h1>Wind Turbine Blade Design</h1>
-        <p class="project-subtitle">
-            MAE 4272: Fluids and Heat Transfer Laboratory | Fall 2026
-        </p>
-        <p>
-            A team engineering project focused on the aerodynamic design, fabrication, and experimental testing of a small-scale wind turbine rotor.
-        </p>
-    </section>
 
     <!-- Project Overview -->
     <section class="project-section">
